@@ -12,7 +12,7 @@ My Manager is a Windows desktop app for checking and managing your PC in one pla
 - **Processes**: See apps and background processes with what each one is for, and end the ones you don't need. Processes that Windows needs are protected.
 - **Network**: See which programs are communicating and through which port, and block or allow a connection with a switch.
 - **Disk**: Drives, partitions, activity and health.
-- **Files**: Scan drives or a single folder. View videos, documents, music, pictures, large files and old files, then select several (hold Shift for a range) and move them to the Recycle Bin. **Free up space** clears temporary files.
+- **Files**: Scan drives or a single folder. View videos, documents, music, pictures, large files and old files, then select several (hold Shift for a range) and move them to the Recycle Bin. Double-click a file to open it. **Free up space** clears temporary files.
 - **Apps**: Installed apps with size and last used date. Uninstall them from here.
 - **Startup apps**: Turn startup apps and services on or off, and change a service's startup type.
 - **History**: Programs you ended, ready to run again.
@@ -30,13 +30,12 @@ My Manager runs as an administrator, because ending processes, changing services
 
 ## Your data
 
-Everything stays on your PC. The main program has no code that sends data, and the installer adds a Windows Firewall rule that blocks its outbound traffic. Only the separate update checker connects to the internet, and only when an update address is set. Problem reports are saved as a file on your PC. You decide whether to send them.
+Everything stays on your PC. The main program has no code that sends data, and the installer adds a Windows Firewall rule that blocks its outbound traffic. Only the separate update checker connects to the internet. Once a day, and when you select **Check for updates**, it reads [version.txt](version.txt) from this repository. It sends no information about you or your PC, but GitHub can see your IP address, as with any website. You can turn off the daily check in **Help > Notify me of new versions**. Problem reports are saved as a file on your PC. You decide whether to send them.
 
 ## Known limits
 
 - A drive scan shows up to 10,000 files in each view. A folder scan shows every file.
 - Changing the language restarts the app, so scan results and graph history are cleared.
-- Update checking needs an address set at build time. Without one, download new versions from Releases.
 - Files on removable drives can't be moved to the Recycle Bin.
 
 ## Build from source
@@ -45,7 +44,7 @@ The build runs on Linux. Install `mingw-w64` and `nsis`, then run:
 
 ```bash
 bash build.sh
-UPDATE_URL=https://your-address/version.txt bash build.sh   # with an update address
+UPDATE_URL=https://your-address/version.txt bash build.sh   # use your own update address
 ```
 
 The installer is created at `dist/MyManager-Setup-version.exe`.
@@ -67,8 +66,8 @@ Code comments are in Korean.
 Put a UTF-8 `version.txt` like this at the update address. `sha256` is the value from `sha256sum` for the installer.
 
 ```
-version=1.1.1
-url=https://your-address/MyManager-Setup-1.1.1.exe
+version=1.1.4
+url=https://your-address/MyManager-Setup-1.1.4.exe
 sha256=64-character value
 notes=One line shown in the notification
 ```

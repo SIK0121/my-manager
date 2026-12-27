@@ -1,5 +1,6 @@
 #!/bin/bash
 # 사용: ./build.sh [test]
+UPDATE_URL="${UPDATE_URL-https://raw.githubusercontent.com/SIK0121/my-manager/main/version.txt}"   # 업데이트 확인 주소
 set -e; cd "$(dirname "$0")"; T=x86_64-w64-mingw32; X=""; O=build; [ "$1" = test ] && { X="-DTESTING"; O=buildt; }; mkdir -p $O; cp -r fonts $O/
 CF="-std=c++17 -Os -ffunction-sections -fdata-sections -fno-strict-aliasing -municode -DNDEBUG $X -Wno-cast-function-type"
 for r in app upd; do $T-windres -I res -c 65001 res/$r.rc -o $O/$r.res.o; done

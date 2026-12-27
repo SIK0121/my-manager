@@ -1,5 +1,12 @@
 # Changelog / 변경 내역
 
+## 1.1.4
+- Double-click a file in the Files tab to open it. Files open with standard permissions, and the app asks first if the file is a program or script.
+- Update checking now works. The app looks for new versions in this repository.
+
+- 파일 탭에서 파일을 더블 클릭하면 열립니다. 일반 권한으로 열리며, 실행 파일이나 스크립트는 먼저 확인합니다.
+- 업데이트 확인을 쓸 수 있습니다. 이 저장소에서 새 버전을 찾습니다.
+
 ## 1.1.3
 - In the Files tab, click anywhere in a row except the Action column to select the file. Hold Shift and click another row to select everything in between.
 - Fixed a highlight that could stay behind after the pointer left a row.
