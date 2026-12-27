@@ -1,5 +1,9 @@
 # Changelog / 변경 내역
 
+## 1.1.2
+- Command Prompt opened with standard permissions now appears in front of the window.
+- 일반 권한으로 연 명령 프롬프트가 창 뒤가 아니라 앞에 뜹니다.
+
 ## 1.1.1
 - Added shortcuts to System Configuration, Registry Editor and Command Prompt. Command Prompt opens with standard permissions. Right-click it to run as administrator.
 - Fixed thin white lines beside some toolbar icons.
