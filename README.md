@@ -30,7 +30,9 @@ My Manager runs as an administrator, because ending processes, changing services
 
 ## Your data
 
-Everything stays on your PC. The main program has no code that sends data, and the installer adds a Windows Firewall rule that blocks its outbound traffic. Only the separate update checker connects to the internet. Once a day, and when you select **Check for updates**, it reads [version.txt](version.txt) from this repository. It sends no information about you or your PC, but GitHub can see your IP address, as with any website. You can turn off the daily check in **Help > Notify me of new versions**. Problem reports are saved as a file on your PC. You decide whether to send them.
+Everything stays on your PC. The main program has no code that sends data, and the installer adds a Windows Firewall rule that blocks its outbound traffic. Only the separate update checker connects to the internet. Shortly after the app starts, every six hours while it runs, once a day in the background, and when you select **Check for updates**, it reads [version.txt](version.txt) from this repository. It sends no information about you or your PC, but GitHub can see your IP address, as with any website. You can turn off the daily check in **Help > Notify me of new versions**. Problem reports are saved as a file on your PC. You decide whether to send them.
+
+When a new version is available, a notice appears at the top of the window, or above the tray icon if the app is in the tray. To turn off notices and automatic checks, clear **Help > Notify me of new versions**.
 
 ## Known limits
 
@@ -66,8 +68,8 @@ Code comments are in Korean.
 Put a UTF-8 `version.txt` like this at the update address. `sha256` is the value from `sha256sum` for the installer.
 
 ```
-version=1.1.4
-url=https://your-address/MyManager-Setup-1.1.4.exe
+version=1.1.5
+url=https://your-address/MyManager-Setup-1.1.5.exe
 sha256=64-character value
 notes=One line shown in the notification
 ```

@@ -1,3 +1,3 @@
-version=1.1.4
-url=https://github.com/SIK0121/my-manager/releases/download/v1.1.4/MyManager-Setup-1.1.4.exe
-sha256=6680e5fcc154fce02fcd942c0455c8baccc86ba2358d7b823ec4bb3587fa9fa7
+version=1.1.5
+url=https://github.com/SIK0121/my-manager/releases/download/v1.1.5/MyManager-Setup-1.1.5.exe
+sha256=db84e08801c58a308baa951bf75f2ffc1e4150e9a1f6f6ade0f5a624ebb5d208

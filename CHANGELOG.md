@@ -1,5 +1,14 @@
 # Changelog / 변경 내역
 
+## 1.1.5
+- When a new version is available, a notice appears at the top of the window. If the app is in the tray, a small notice appears above the tray icon and the tray menu gets an update item.
+- Turn notices and automatic checks on or off in Help > Notify me of new versions.
+- A version is announced only after its installer can be downloaded.
+
+- 새 버전이 나오면 창 위쪽에 알림이 뜹니다. 트레이에 있을 때는 트레이 아이콘 위에 작은 알림이 뜨고, 트레이 메뉴에 업데이트 항목이 생깁니다.
+- 도움말 > 새 버전 알림 받기에서 알림과 자동 확인을 켜고 끌 수 있습니다.
+- 설치 파일을 내려받을 수 있게 된 버전만 알립니다.
+
 ## 1.1.4
 - Double-click a file in the Files tab to open it. Files open with standard permissions, and the app asks first if the file is a program or script.
 - Update checking now works. The app looks for new versions in this repository.
