@@ -22,7 +22,7 @@
 
 ## 설치
 
-[Releases](../../releases)에서 `MyManager-버전-Windows.zip`을 받아 압축을 풀고 설치 파일을 실행합니다. 64비트 Windows 10 이상이 필요합니다.
+[Releases](../../releases)에서 `MyManager-Setup-버전.exe`를 받아 실행합니다. 64비트 Windows 10 이상이 필요합니다.
 
 개발자 서명이 없는 앱이라 처음 실행할 때 보안 안내가 나타납니다. "추가 정보"를 누른 뒤 "실행"을 누릅니다.
 

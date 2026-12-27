@@ -22,7 +22,7 @@ My Manager is a Windows desktop app for checking and managing your PC in one pla
 
 ## Install
 
-Download `MyManager-version-Windows.zip` from [Releases](../../releases), unzip it and run the installer. You need 64-bit Windows 10 or later.
+Download `MyManager-Setup-version.exe` from [Releases](../../releases) and run it. You need 64-bit Windows 10 or later.
 
 The app isn't signed with a developer certificate, so you'll see a security warning the first time. Select **More info**, then **Run anyway**.
 
