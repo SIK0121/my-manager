@@ -1,5 +1,12 @@
 # Changelog / 변경 내역
 
+## 1.1.3
+- In the Files tab, click anywhere in a row except the Action column to select the file. Hold Shift and click another row to select everything in between.
+- Fixed a highlight that could stay behind after the pointer left a row.
+
+- 파일 탭에서 제어 열을 뺀 줄의 아무 곳이나 눌러도 파일이 선택됩니다. Shift를 누른 채 다른 줄을 누르면 그 사이의 파일이 모두 선택됩니다.
+- 마우스가 지나간 줄에 밝은 표시가 남던 문제를 고쳤습니다.
+
 ## 1.1.2
 - Command Prompt opened with standard permissions now appears in front of the window.
 - 일반 권한으로 연 명령 프롬프트가 창 뒤가 아니라 앞에 뜹니다.

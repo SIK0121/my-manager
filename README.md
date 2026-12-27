@@ -12,7 +12,7 @@ My Manager is a Windows desktop app for checking and managing your PC in one pla
 - **Processes**: See apps and background processes with what each one is for, and end the ones you don't need. Processes that Windows needs are protected.
 - **Network**: See which programs are communicating and through which port, and block or allow a connection with a switch.
 - **Disk**: Drives, partitions, activity and health.
-- **Files**: Scan drives or a single folder. View videos, documents, music, pictures, large files and old files, then move several at once to the Recycle Bin. **Free up space** clears temporary files.
+- **Files**: Scan drives or a single folder. View videos, documents, music, pictures, large files and old files, then select several (hold Shift for a range) and move them to the Recycle Bin. **Free up space** clears temporary files.
 - **Apps**: Installed apps with size and last used date. Uninstall them from here.
 - **Startup apps**: Turn startup apps and services on or off, and change a service's startup type.
 - **History**: Programs you ended, ready to run again.

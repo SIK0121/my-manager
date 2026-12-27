@@ -34,7 +34,7 @@ using std::wstring; using std::string; using std::vector; using std::map; using 
 typedef uint64_t u64; typedef uint32_t u32; typedef int64_t i64;
 
 #define APP_NAME L"My Manager"
-#define APP_VER  L"1.1.2"
+#define APP_VER  L"1.1.3"
 #define APP_DIRNAME L"My Tools\\My Manager"
 #define APP_REG L"Software\\My Tools\\My Manager"
 #define APP_SITE L"https://github.com/SIK0121"
