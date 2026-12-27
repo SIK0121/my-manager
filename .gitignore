@@ -1,0 +1,9 @@
+build/
+buildt/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.env*
+desktop.ini
+.tmp.drive*/

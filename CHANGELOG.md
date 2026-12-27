@@ -1,0 +1,25 @@
+# Changelog / 변경 내역
+
+## 1.1.1
+- Added shortcuts to System Configuration, Registry Editor and Command Prompt. Command Prompt opens with standard permissions. Right-click it to run as administrator.
+- Fixed thin white lines beside some toolbar icons.
+
+- 시스템 구성, 레지스트리 편집기, 명령 프롬프트 바로가기를 추가했습니다. 명령 프롬프트는 일반 권한으로 열리며, 오른쪽 클릭하면 관리자 권한으로 열 수 있습니다.
+- 일부 아이콘 옆에 보이던 가는 흰 선을 없앴습니다.
+
+## 1.1.0
+- Added the Apps tab, a Services view, multiple selection of files and Free up space.
+- Files can be viewed by type, with up to 10,000 files in each view of a drive scan.
+- Revised the English, Japanese, Chinese and Spanish text to match the terms Windows uses.
+
+- 앱 탭, 서비스 보기, 파일 여러 개 선택, 공간 정리를 추가했습니다.
+- 파일을 종류별로 볼 수 있으며, 드라이브 스캔은 보기마다 최대 1만 개까지 표시합니다.
+- 영어, 일본어, 중국어, 스페인어 문구를 Windows에서 쓰는 용어에 맞춰 고쳤습니다.
+
+## 1.0.10
+- Changing the language keeps the window's position and size.
+- 언어를 바꿔도 창 위치와 크기를 유지합니다.
+
+## 1.0.9
+- Added English, Japanese, Simplified Chinese and Spanish.
+- 영어, 일본어, 중국어(간체), 스페인어를 추가했습니다.
